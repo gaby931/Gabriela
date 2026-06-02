@@ -1,0 +1,257 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dragón y Balón | Tu Pasión Eterna</title>
+    <style>
+        /* --- ESTILOS GENERALES Y PALETA DE COLORES (ROJO, ORO, NEGRO) --- */
+        :root {
+            --rojo-imperial: #cc0000;
+            --rojo-brillante: #ff1a1a;
+            --oro-dragon: #ffd700;
+            --oro-oscuro: #b8860b;
+            --negro-dinastia: #111111;
+            --blanco-puro: #ffffff;
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+
+        body {
+            background-color: var(--negro-dinastia);
+            color: var(--blanco-puro);
+            overflow-x: hidden;
+            background-image: linear-gradient(135deg, #111 25%, #1a0000 100%);
+        }
+
+        /* --- HERO SECTION --- */
+        header {
+            min-height: 100vh;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            text-align: center;
+            padding: 20px;
+            position: relative;
+            border-bottom: 5px solid var(--oro-dragon);
+            background: radial-gradient(circle, rgba(204,0,0,0.2) 0%, rgba(17,17,17,1) 70%);
+        }
+
+        /* Detalles estéticos estilo chino */
+        header::before, header::after {
+            content: "足球"; /* Fútbol en caracteres chinos */
+            position: absolute;
+            font-size: 8rem;
+            color: rgba(255, 215, 0, 0.05);
+            font-weight: bold;
+            z-index: 0;
+        }
+        header::before { top: 10%; left: 5%; }
+        header::after { bottom: 10%; right: 5%; }
+
+        .lema-contenedor {
+            z-index: 1;
+            max-width: 800px;
+        }
+
+        h1 {
+            font-size: 3.5rem;
+            color: var(--oro-dragon);
+            text-transform: uppercase;
+            text-shadow: 0 0 20px var(--rojo-brillante), 3px 3px 0px var(--negro-dinastia);
+            margin-bottom: 20px;
+            letter-spacing: 2px;
+            animation: pulsoOro 3s infinite alternate;
+        }
+
+        .lema {
+            font-size: 2rem;
+            color: var(--blanco-puro);
+            font-style: italic;
+            border-left: 5px solid var(--rojo-imperial);
+            border-right: 5px solid var(--rojo-imperial);
+            padding: 10px 20px;
+            background: rgba(0, 0, 0, 0.6);
+            box-shadow: 0 0 15px rgba(255, 26, 26, 0.4);
+            display: inline-block;
+        }
+
+        /* --- SECCIÓN EMOTIVA DINÁMICA --- */
+        .seccion-emocion {
+            padding: 80px 20px;
+            text-align: center;
+            background: linear-gradient(to bottom, var(--negro-dinastia), var(--rojo-imperial), var(--negro-dinastia));
+        }
+
+        .caja-sabiduria {
+            background: rgba(0, 0, 0, 0.85);
+            max-width: 700px;
+            margin: 0 auto;
+            padding: 40px;
+            border: 3px solid var(--oro-dragon);
+            border-radius: 15px;
+            box-shadow: 0 0 30px rgba(255, 215, 0, 0.2);
+            transition: all 0.5s ease;
+        }
+
+        #texto-emotivo {
+            font-size: 1.6rem;
+            line-height: 1.6;
+            margin-bottom: 30px;
+            min-height: 100px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: #ffe6e6;
+            font-weight: 300;
+        }
+
+        .btn-interactivo {
+            background: linear-gradient(45deg, var(--oro-oscuro), var(--oro-dragon));
+            color: var(--negro-dinastia);
+            border: none;
+            padding: 15px 35px;
+            font-size: 1.2rem;
+            font-weight: bold;
+            text-transform: uppercase;
+            cursor: pointer;
+            border-radius: 50px;
+            box-shadow: 0 5px 15px rgba(255, 215, 0, 0.4);
+            transition: transform 0.2s, box-shadow 0.2s;
+        }
+
+        .btn-interactivo:hover {
+            transform: scale(1.05);
+            box-shadow: 0 0 25px var(--oro-dragon);
+        }
+
+        .btn-interactivo:active {
+            transform: scale(0.98);
+        }
+
+        /* --- CONTADOR DE ENERGÍA DE PASIÓN --- */
+        .contador-contenedor {
+            padding: 60px 20px;
+            text-align: center;
+        }
+
+        .progreso-bar {
+            width: 300px;
+            height: 25px;
+            background-color: #222;
+            border: 2px solid var(--oro-dragon);
+            margin: 20px auto;
+            border-radius: 20px;
+            overflow: hidden;
+        }
+
+        .progreso-llenado {
+            width: 10%;
+            height: 100%;
+            background: linear-gradient(90deg, var(--rojo-imperial), var(--oro-dragon));
+            transition: width 0.4s ease;
+        }
+
+        /* --- ANIMACIONES --- */
+        @keyframes pulsoOro {
+            0% { text-shadow: 0 0 10px var(--rojo-brillante), 3px 3px 0px var(--negro-dinastia); }
+            100% { text-shadow: 0 0 30px var(--oro-dragon), 3px 3px 0px var(--negro-dinastia); }
+        }
+
+        /* --- FOOTER --- */
+        footer {
+            text-align: center;
+            padding: 30px;
+            background-color: #090909;
+            color: #666;
+            font-size: 0.9rem;
+            border-top: 1px solid #222;
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <div class="lema-contenedor">
+            <h1>El Camino del Guerrero del Balón</h1>
+            <div class="lema">
+                "No dejes tu pasión por algo que no amas"
+            </div>
+        </div>
+    </header>
+
+    <section class="seccion-emocion">
+        <div class="caja-sabiduria">
+            <p id="texto-emotivo">El césped es nuestro pergamino y el balón la tinta con la que escribimos nuestra historia. Presiona el botón para despertar tu fuego interior.</p>
+            <button class="btn-interactivo" onclick="cambiarFrase()">Invocar Sabiduría</button>
+        </div>
+    </section>
+
+    <section class="contador-contenedor">
+        <h2>¿Qué tan fuerte ruge tu dragón futbolero hoy?</h2>
+        <p style="color: #aaa; margin-top: 10px;">Haz clic para aumentar la energía de tu juego</p>
+        <div class="progreso-bar">
+            <div id="barra" class="progreso-llenado"></div>
+        </div>
+        <button class="btn-interactivo" style="padding: 10px 20px; font-size: 1rem; background: var(--rojo-imperial); color: white; box-shadow: none;" onclick="elevarPasion()">¡Encender Fuego!</button>
+    </section>
+
+    <footer>
+        <p>© 2026 Dragón y Balón. Honor, Respeto y Fútbol Eterno.</p>
+    </footer>
+
+    <script>
+        // Array de frases emotivas y profundas (sin repeticiones literales)
+        const frasesEmotivas = [
+            "Cada gota de sudor en la cancha es un tributo al niño que fuiste y que juró nunca abandonar este balón.",
+            "En el crujido del poste y el grito de gol se esconde el verdadero latido de tu alma libre.",
+            "Los imperios caen y las dinastías cambian, pero la lealtad hacia los colores de tu camiseta permanece inmortal.",
+            "Cuando tus piernas no puedan más, deja que el corazón corra por ti. Ahí radica la magia del guerrero.",
+            "El fútbol no es un juego de azar, es un arte marcial donde el espíritu domina a la materia en cada jugada.",
+            "No juegues para ser recordado por la multitud, juega para honrar el fuego sagrado que llevas dentro.",
+            "Una derrota en la cancha es solo una lección del destino para moldear el oro de tu carácter.",
+            "El balón no miente: premia al que es honesto, al que se entrega por completo y al que ama sin condiciones."
+        ];
+
+        let ultimaPosicion = -1;
+
+        function cambiarFrase() {
+            const elementoTexto = document.getElementById('texto-emotivo');
+            let nuevaPosicion;
+
+            // Algoritmo para garantizar que NO se repita la frase anterior consecutivamente
+            do {
+                nuevaPosicion = Math.floor(Math.random() * frasesEmotivas.length);
+            } while (nuevaPosicion === ultimaPosicion);
+
+            ultimaPosicion = nuevaPosicion;
+
+            // Animación de desvanecimiento rápida mediante JS
+            elementoTexto.style.opacity = 0;
+            
+            setTimeout(() => {
+                elementoTexto.innerText = frasesEmotivas[nuevaPosicion];
+                elementoTexto.style.opacity = 1;
+                elementoTexto.style.transition = "opacity 0.5s ease";
+            }, 200);
+        }
+
+        // Lógica para el medidor de pasión interactivo
+        let porcentajePasion = 10;
+        function elevarPasion() {
+            porcentajePasion += 15;
+            if (porcentajePasion > 100) {
+                porcentajePasion = 100;
+                alert("¡Tu pasión ha alcanzado el nivel del Dragón Celestial! Nada puede detenerte.");
+            }
+            document.getElementById('barra').style.width = porcentajePasion + '%';
+        }
+    </script>
+</body>
+</html>
